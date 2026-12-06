@@ -24,7 +24,7 @@ pip install python-benedict
 
 ## الكلمات اللي بتضيفها
 
-**235 عنصراً عربياً** (الدوال: 234، الثوابت: 1).
+**234 عنصراً عربياً** (الدوال: 233، الثوابت: 1).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -228,7 +228,6 @@ pip install python-benedict
 | `بينيديكت_سيرياليزيرس_يني_INI_سيرياليزير_ينكود` | `benedict.serializers.ini.INISerializer.encode` | دالة |
 | `بينيديكت_كور_عناصر_مرتب_عناصر_مرتب_حسب_قيم` | `benedict.core.items_sorted.items_sorted_by_values` | دالة |
 | `بينيديكت_كور_عناصر_مرتب_عناصر_مرتب_حسب_مفاتيح` | `benedict.core.items_sorted.items_sorted_by_keys` | دالة |
-| `بينيديكت_وتيلس_باتيرن_وتيل_كومبيل_ويلدكارد_باتيرن` | `benedict.utils.pattern_util.compile_wildcard_pattern` | دالة |
 | `بينيديكت_وتيلس_ستشيما_وتيل_ابلي_ستشيما` | `benedict.utils.schema_util.apply_schema` | دالة |
 | `بينيديكت_وتيلس_نوع_وتيل_هل_تاريخ_ووقت` | `benedict.utils.type_util.is_datetime` | دالة |
 | `بينيديكت_وتيلس_نوع_وتيل_هل_تسلسل` | `benedict.utils.type_util.is_sequence` | دالة |
