@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة python_benedict لـ APL.
 
-مكتبة benedict للغة APL.
+مكتبة python_benedict — مكتبة benedict للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية benedict، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -209,7 +209,6 @@ PYTHON_BENEDICT_FUNCS = {
     "بينيديكت_سيرياليزيرس_يني_INI_سيرياليزير_ينكود": "benedict.serializers.ini.INISerializer.encode",
     "بينيديكت_كور_عناصر_مرتب_عناصر_مرتب_حسب_قيم": "benedict.core.items_sorted.items_sorted_by_values",
     "بينيديكت_كور_عناصر_مرتب_عناصر_مرتب_حسب_مفاتيح": "benedict.core.items_sorted.items_sorted_by_keys",
-    "بينيديكت_وتيلس_باتيرن_وتيل_كومبيل_ويلدكارد_باتيرن": "benedict.utils.pattern_util.compile_wildcard_pattern",
     "بينيديكت_وتيلس_ستشيما_وتيل_ابلي_ستشيما": "benedict.utils.schema_util.apply_schema",
     "بينيديكت_وتيلس_نوع_وتيل_هل_تاريخ_ووقت": "benedict.utils.type_util.is_datetime",
     "بينيديكت_وتيلس_نوع_وتيل_هل_تسلسل": "benedict.utils.type_util.is_sequence",
@@ -249,12 +248,12 @@ PYTHON_BENEDICT_CONSTS = {
     "بينيديكت_ديكتس_كيباث_كيباث_وتيل_KEY_INDEX_RE": "benedict.dicts.keypath.keypath_util.KEY_INDEX_RE",
 }
 
-IMPORT_MODULES = ['benedict', 'benedict.core.clean', 'benedict.core.clone', 'benedict.core.dump', 'benedict.core.filter', 'benedict.core.find', 'benedict.core.flatten', 'benedict.core.groupby', 'benedict.core.invert', 'benedict.core.items_sorted', 'benedict.core.keylists', 'benedict.core.keypaths', 'benedict.core.match', 'benedict.core.merge', 'benedict.core.move', 'benedict.core.nest', 'benedict.core.remove', 'benedict.core.rename', 'benedict.core.search', 'benedict.core.standardize', 'benedict.core.subset', 'benedict.core.swap', 'benedict.core.traverse', 'benedict.core.unflatten', 'benedict.core.unique', 'benedict.dicts', 'benedict.dicts.base.base_dict', 'benedict.dicts.io.io_dict', 'benedict.dicts.io.io_util', 'benedict.dicts.keyattr.keyattr_dict', 'benedict.dicts.keylist.keylist_dict', 'benedict.dicts.keylist.keylist_util', 'benedict.dicts.keypath.keypath_dict', 'benedict.dicts.keypath.keypath_util', 'benedict.dicts.parse.parse_dict', 'benedict.dicts.parse.parse_util', 'benedict.exceptions', 'benedict.extras', 'benedict.serializers', 'benedict.serializers.abstract', 'benedict.serializers.base64', 'benedict.serializers.cli', 'benedict.serializers.csv', 'benedict.serializers.html', 'benedict.serializers.ini', 'benedict.serializers.json', 'benedict.serializers.pickle', 'benedict.serializers.plist', 'benedict.serializers.query_string', 'benedict.serializers.toml', 'benedict.serializers.xls', 'benedict.serializers.xml', 'benedict.serializers.yaml', 'benedict.utils.pattern_util', 'benedict.utils.schema_util', 'benedict.utils.type_util']
+IMPORT_MODULES = ['benedict', 'benedict.core.clean', 'benedict.core.clone', 'benedict.core.dump', 'benedict.core.filter', 'benedict.core.find', 'benedict.core.flatten', 'benedict.core.groupby', 'benedict.core.invert', 'benedict.core.items_sorted', 'benedict.core.keylists', 'benedict.core.keypaths', 'benedict.core.match', 'benedict.core.merge', 'benedict.core.move', 'benedict.core.nest', 'benedict.core.remove', 'benedict.core.rename', 'benedict.core.search', 'benedict.core.standardize', 'benedict.core.subset', 'benedict.core.swap', 'benedict.core.traverse', 'benedict.core.unflatten', 'benedict.core.unique', 'benedict.dicts', 'benedict.dicts.base.base_dict', 'benedict.dicts.io.io_dict', 'benedict.dicts.io.io_util', 'benedict.dicts.keyattr.keyattr_dict', 'benedict.dicts.keylist.keylist_dict', 'benedict.dicts.keylist.keylist_util', 'benedict.dicts.keypath.keypath_dict', 'benedict.dicts.keypath.keypath_util', 'benedict.dicts.parse.parse_dict', 'benedict.dicts.parse.parse_util', 'benedict.exceptions', 'benedict.extras', 'benedict.serializers', 'benedict.serializers.abstract', 'benedict.serializers.base64', 'benedict.serializers.cli', 'benedict.serializers.csv', 'benedict.serializers.html', 'benedict.serializers.ini', 'benedict.serializers.json', 'benedict.serializers.pickle', 'benedict.serializers.plist', 'benedict.serializers.query_string', 'benedict.serializers.toml', 'benedict.serializers.xls', 'benedict.serializers.xml', 'benedict.serializers.yaml', 'benedict.utils.schema_util', 'benedict.utils.type_util']
 IMPORT_CHECK = r"(?<![\w.])(?:benedict)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 PYTHON_BENEDICT_HELP = [
-    "# python_benedict - مكتبة benedict للغة APL",
+    "# python_benedict - مكتبة python_benedict — مكتبة benedict للغة APL للغة APL",
 ]
 
 _PYTHON_BENEDICT_TOKEN = re.compile(
